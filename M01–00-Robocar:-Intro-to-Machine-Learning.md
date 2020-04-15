@@ -1,9 +1,3 @@
-# Raspberry Pi Hackathon Application Examples
-
-For the purpose of the Hackathon, we'll showcase the three most popular applications of the Raspberry Pi single-board computer.
-
-## Internet of Things (IoT)
-
 Follow the [instructions for installing WebIOPi](https://github.com/acrobotic/Ai_Demos_RPi/tree/master/demos/gpio#webiopi). Run the `setup.sh` script and when prompted to access your Pi from over the Internet, select 'yes'. If you have already installed WebIOPi, run the `./weaved-setup.bin` to install the Weaved IoT Kit and access your device over Internet. You will need to register at [http://developer.weaved.com](http://developer.weaved.com) to access your device.
 
 ## Robotics
