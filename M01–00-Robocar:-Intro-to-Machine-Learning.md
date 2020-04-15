@@ -1,5 +1,7 @@
 Follow the [instructions for installing WebIOPi](https://github.com/acrobotic/Ai_Demos_RPi/tree/master/demos/gpio#webiopi). Run the `setup.sh` script and when prompted to access your Pi from over the Internet, select 'yes'. If you have already installed WebIOPi, run the `./weaved-setup.bin` to install the Weaved IoT Kit and access your device over Internet. You will need to register at [http://developer.weaved.com](http://developer.weaved.com) to access your device.
 
+https://drive.google.com/open?id=14y48VQQDh2FVl9tFWuCMQ13i5h8Ak8fS
+
 ## Robotics
 
 ### List of Parts
