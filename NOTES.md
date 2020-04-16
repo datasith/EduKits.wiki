@@ -21,3 +21,5 @@
         ssid="YOUR_SSID"
         psk="YOUR_PASSWORD"
     }
+
+Note that there might be issues with 5GHz networks.
