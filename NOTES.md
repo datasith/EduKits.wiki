@@ -10,7 +10,7 @@
     import sys
     !{sys.executable} -m pip install sht-sensor
 
-* Create the file `wpa_supplicant.conf` in the `/boot` partition, and include the following details:
+* Connecting to your Wi-Fi from boot. Create the file `wpa_supplicant.conf` in the `/boot` partition, and include the following details:
 <!-- ... -->
     ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
     update_config=1
